@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema Inventario - Laboratorios</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Averia Sans Libre", sans-serif;
+}
+
+body{
+background:#A78D78;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
+/* Contenedor tipo app */
+.app{
+width:340px;
+background:#6E473B;
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Header */
+
+.header{
+background:#4b4037;
+color:white;
+padding:20px;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.back{
+background:white;
+color:#4b4037;
+width:32px;
+height:32px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+}
+
+.header h2{
+font-size:16px;
+}
+
+/* Contenido */
+
+.container{
+padding:20px;
+}
+
+/* Tarjetas */
+
+.card{
+background:#a78d78;
+border-radius:15px;
+padding:15px;
+margin-bottom:15px;
+display:flex;
+align-items:center;
+gap:15px;
+cursor:pointer;
+transition:0.25s;
+text-decoration:none;
+}
+
+.card:hover{
+transform:scale(1.03);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Imagen */
+
+.card img{
+width:60px;
+height:60px;
+border-radius:10px;
+background:#4b4037;
+padding:8px;
+}
+
+/* Texto */
+
+.card h3{
+color:white;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="header">
+<a href="iniciosesion.html" class="back">←</a>
+<h2>Sistema Inventario - Laboratorios</h2>
+</div>
+
+<div class="container">
+
+<a class="card" href="regisequipos.html">
+<img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png">
+<h3>Registrar Equipo</h3>
+</a>
+
+<a class="card" href="reporte.html">
+<img src="https://cdn-icons-png.flaticon.com/512/1828/1828843.png">
+<h3>Reportar Falla</h3>
+</a>
+
+<a class="card" href="tabla.html">
+<img src="https://cdn-icons-png.flaticon.com/512/32/32284.png">
+<h3>Tabla de Reportes</h3>
+</a>
+
+<a class="card" href="creausuario.html">
+<img src="https://cdn-icons-png.flaticon.com/512/760/760737.png">
+<h3>Crear Usuario</h3>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reportar Falla</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+input[type="file"]{
+    margin-top:10px;
+}
+
+body{
+    margin:0;
+    font-family:'Averia Sans Libre', sans-serif;
+    background:#e6e6e6;
+}
+
+/* Encabezado */
+.header{
+    background:#a69786;
+    height:230px;
+    color:white;
+    padding:20px;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    position:relative;
+    text-align:center;
+}
+
+.header h2{
+    margin:0;
+}
+
+/* Flecha */
+.back{
+    position:absolute;
+    left:15px;
+    top:20px;
+    background:white;
+    color:#4b4037;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Iconos */
+.icons{
+    margin-top:20px;
+}
+
+.icons img{
+    width:120px;
+}
+
+/* Tarjeta */
+.card{
+    background:#f2f2f2;
+    margin:20px 15px 20px 15px;
+    padding:20px;
+    border-radius:25px;
+}
+
+/* Icono burbuja */
+.chat{
+    width:45px;
+    height:45px;
+    background:#5a4f4f;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    margin:-40px auto 10px auto;
+    font-size:20px;
+}
+
+/* Campos */
+.info{
+    margin-top:10px;
+}
+
+.row{
+    margin:8px 0;
+}
+
+.label{
+    font-weight:bold;
+    color:#444;
+}
+
+.value{
+    margin-left:10px;
+    color:#777;
+}
+
+.btn-foto{
+    display:inline-block;
+    background:#5a4f4f;
+    color:white;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.btn-foto input{
+    display:none;
+}
+
+/* Caja de descripción */
+textarea{
+    width:100%;
+    height:80px;
+    border:none;
+    background:#d3d2d2;
+    border-radius:5px;
+    margin-top:10px;
+}
+.btn{
+    display:inline-block;
+    margin-top:8px;
+    padding:6px 12px;
+    background:#71a477;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+}
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<a href="menu.html" class="back">←</a>
+
+<h2>Reportar Falla</h2>
+
+<div class="icons">
+<img src="https://cdn-icons-png.flaticon.com/512/564/564619.png">
+</div>
+</div>
+
+<div class="card">
+<div class="chat">💬</div>
+
+<div class="info">
+<div class="row">
+<span class="label">Num de máquina</span>
+<span class="value">41</span>
+</div>
+
+<div class="row">
+<span class="label">Fecha:</span>
+<span class="value">12/02/2025</span>
+</div>
+
+<div class="row">
+<span class="label">Hora:</span>
+<span class="value">2:22 pm</span>
+</div>
+
+<div class="row">
+<span class="label">Laboratorio:</span>
+<span class="value">2</span>
+</div>
+
+<div class="row">
+<span class="label">Descripción de la Falla:</span>
+</div>
+
+<textarea></textarea>
+
+<label class="btn-foto">
+Tomar / Subir Foto
+<input type="file" accept="image/*" capture="environment">
+
+</label><br>
+<a href="ver_reporte.html" class="btn">Guardar</a>
+</div>
+</div>
+
+</body>
+</html>

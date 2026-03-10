@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inicio de Sesión</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:wght@300;400;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Averia Sans Libre", sans-serif;
+}
+
+body{
+background:#A78D78;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
+/* Contenedor tipo teléfono */
+
+.phone{
+width:330px;
+background:#6E473B;
+border-radius:35px;
+padding:35px 25px;
+box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* Avatar */
+
+.avatar{
+display:flex;
+justify-content:center;
+margin-bottom:20px;
+}
+
+.avatar img{
+width:90px;
+height:90px;
+border-radius:50%;
+background:#A78D78;
+padding:10px;
+}
+
+/* Titulo */
+
+h1{
+color:white;
+margin-bottom:15px;
+font-size:28px;
+}
+
+/* Labels */
+
+label{
+display:block;
+color:#291C0E;
+font-weight:bold;
+margin-top:10px;
+}
+
+/* Inputs */
+
+input{
+width:100%;
+padding:10px;
+border-radius:15px;
+border:none;
+margin-top:5px;
+margin-bottom:10px;
+background:#dcdcdc;
+}
+
+/* Botón */
+
+.btn{
+width:100%;
+background:#291C0E;
+color:white;
+padding:10px;
+border-radius:20px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+display:block;
+text-align:center;
+text-decoration:none;
+}
+
+.btn:hover{
+background:#3a312a;
+}
+
+/* Separador */
+
+.separator{
+text-align:center;
+margin:15px 0;
+color:white;
+}
+
+/* Google */
+
+.google{
+background:white;
+border-radius:20px;
+padding:8px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+font-size:14px;
+cursor:pointer;
+}
+
+.google img{
+width:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="avatar">
+<img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+</div>
+
+<h1>Inicio de Sesión</h1>
+
+<label>Email</label>
+<input type="email">
+
+<label>Contraseña</label>
+<input type="password">
+
+<a href="menu.html" class="btn">Iniciar Sesión</a>
+
+<div class="separator">o</div>
+
+<div class="google">
+<img src="https://cdn-icons-png.flaticon.com/512/300/300221.png">
+Continuar con Google
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Historial de Reportes</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+body{
+    margin:0;
+    font-family:'Averia Sans Libre', sans-serif;
+    background:#e6e6e6;
+}
+
+/* Encabezado */
+.header{
+    background:#a69786;
+    height:230px;
+    color:white;
+    padding:20px;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    position:relative;
+    text-align:center;
+}
+
+.header h2{
+    margin:0;
+}
+
+/* Flecha */
+.back{
+    position:absolute;
+    left:15px;
+    top:20px;
+    background:white;
+    color:#4b4037;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Icono */
+.icons{
+    margin-top:20px;
+}
+
+.icons img{
+    width:110px;
+}
+
+/* Tarjeta principal */
+.card{
+    background:#f2f2f2;
+    margin:20px 15px;
+    padding:20px;
+    border-radius:25px;
+}
+
+/* Cada reporte */
+.reporte{
+    background:white;
+    border-radius:15px;
+    padding:12px;
+    margin-bottom:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Texto */
+.label{
+    font-weight:bold;
+    color:#444;
+}
+
+.value{
+    color:#777;
+}
+
+/* botón ver */
+.btn{
+    display:inline-block;
+    margin-top:8px;
+    padding:6px 12px;
+    background:#5a4f4f;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+}
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<a href="menu.html" class="back">←</a>
+
+<h2>Reportes Enviados</h2>
+
+<div class="icons">
+<img src="https://cdn-icons-png.flaticon.com/512/564/564619.png">
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="reporte">
+<div><span class="label">Máquina:</span> <span class="value">44</span></div>
+<div><span class="label">Fecha:</span> <span class="value">12/02/2025</span></div>
+<div><span class="label">Falla:</span> <span class="value">No prende el monitor</span></div>
+<a href="ver_reporte.html" class="btn">Ver reporte</a>
+</div>
+
+<div class="reporte">
+<div><span class="label">Máquina:</span> <span class="value">12</span></div>
+<div><span class="label">Fecha:</span> <span class="value">10/02/2025</span></div>
+<div><span class="label">Falla:</span> <span class="value">Teclado no funciona</span></div>
+<a href="ver_reporte.html" class="btn">Ver reporte</a>
+</div>
+
+<div class="reporte">
+<div><span class="label">Máquina:</span> <span class="value">31</span></div>
+<div><span class="label">Fecha:</span> <span class="value">08/02/2025</span></div>
+<div><span class="label">Falla:</span> <span class="value">Internet muy lento</span></div>
+<a href="ver_reporte.html" class="btn">Ver reporte</a>
+</div>
+
+</div>
+
+</body>
+</html>

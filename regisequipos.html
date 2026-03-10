@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Equipo</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+body{
+    margin:0;
+    font-family:'Averia Sans Libre', sans-serif;
+    background:#e6e6e6;
+}
+
+/* Encabezado */
+.header{
+    background:#a69786;
+    height:230px;
+    color:white;
+    padding:20px;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    text-align:center;
+}
+
+.header h2{
+    margin:0;
+}
+
+/* Flecha */
+.back{
+    position:absolute;
+    left:15px;
+    top:20px;
+    background:white;
+    color:#4b4037;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Icono */
+.icons{
+    margin-top:20px;
+}
+
+.icons img{
+    width:120px;
+}
+
+/* Tarjeta */
+.card{
+    background:#f2f2f2;
+    margin:20px 15px 20px 15px;
+    padding:20px;
+    border-radius:25px;
+}
+
+/* Icono chat */
+.chat{
+    width:45px;
+    height:45px;
+    background:#5a4f4f;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    margin:-40px auto 10px auto;
+    font-size:20px;
+}
+
+/* info */
+.info{
+    margin-top:10px;
+}
+
+.row{
+    margin:8px 0;
+}
+
+.label{
+    font-weight:bold;
+    color:#444;
+}
+
+.value{
+    margin-left:10px;
+    color:#777;
+}
+
+/* textarea */
+textarea{
+    width:100%;
+    height:80px;
+    border:none;
+    background:#d3d2d2;
+    border-radius:5px;
+    margin-top:10px;
+}
+.btn{
+    display:inline-block;
+    margin-top:8px;
+    padding:6px 12px;
+    background:#71a477;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+}
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<a href="menu.html" class="back">←</a>
+<h2>Registrar Equipo</h2>
+
+<div class="icons">
+<img src="https://cdn-icons-png.flaticon.com/512/2920/2920349.png">
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="chat">💬</div>
+
+<div class="info">
+
+<div class="row">
+<span class="label">Número de la máquina:</span>
+<span class="value">44</span>
+</div>
+
+<div class="row">
+<span class="label">Laboratorio:</span>
+<span class="value">3</span>
+</div>
+
+<div class="row">
+<span class="label">Marca:</span>
+<span class="value">Lenovo</span>
+</div>
+
+<div class="row">
+<span class="label">Modelo:</span>
+<span class="value">IdeaPad13</span>
+</div>
+
+<div class="row">
+<span class="label">Teclado:</span>
+<span class="value">Lenovo</span>
+</div>
+
+<div class="row">
+<span class="label">Mouse:</span>
+<span class="value">Lenovo</span>
+</div>
+
+</div>
+
+<textarea></textarea>
+<a href="ver_reporte.html" class="btn">Guardar</a>
+</div>
+
+</body>
+</html>

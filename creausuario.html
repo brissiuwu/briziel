@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Crear Usuario</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+body{
+    margin:0;
+    font-family:'Averia Sans Libre', sans-serif;
+    background:#e6e6e6;
+}
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
+/* Encabezado */
+.header{
+    background:#a69786;
+    height:230px;
+    color:white;
+    padding:20px;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    position:relative;
+    text-align:center;
+}
+
+.header h2{
+    margin:0;
+}
+
+/* Flecha regresar */
+.back{
+    position:absolute;
+    left:15px;
+    top:20px;
+    background:white;
+    color:#4b4037;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Icono */
+.icons{
+    margin-top:20px;
+}
+
+.icons img{
+    width:110px;
+}
+
+/* Tarjeta */
+.card{
+    background:#f2f2f2;
+    margin:20px 15px;
+    padding:20px;
+    border-radius:25px;
+}
+
+/* Icono chat */
+.chat{
+    width:45px;
+    height:45px;
+    background:#5a4f4f;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    margin:-40px auto 10px auto;
+    font-size:20px;
+}
+
+/* Campos */
+.campo{
+    margin:10px 0;
+}
+
+label{
+    font-weight:bold;
+    color:#444;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+    background:#d3d2d2;
+    margin-top:5px;
+}
+
+/* Botón */
+.btn{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    background:#5a4f4f;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<a href="menu.html" class="back">←</a>
+
+<h2>Crear Usuario</h2>
+
+<div class="icons">
+<img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="chat">👤</div>
+
+<div class="campo">
+<label>Nombre</label>
+<input type="text" placeholder="Escribe el nombre">
+</div>
+
+<div class="campo">
+<label>Correo</label>
+<input type="email" placeholder="correo@ejemplo.com">
+</div>
+
+<div class="campo">
+<label>Usuario</label>
+<input type="text" placeholder="Nombre de usuario">
+</div>
+
+<div class="campo">
+<label>Contraseña</label>
+<input type="password" placeholder="********">
+</div>
+
+<button class="btn">Crear Usuario</button>
+
+</div>
+
+</body>
+</html>
